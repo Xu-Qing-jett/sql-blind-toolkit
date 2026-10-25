@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# 本地运行产生的结论文件（含目标地址，不建议公开）
+last_result.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.log
+Thumbs.db
+desktop.ini
